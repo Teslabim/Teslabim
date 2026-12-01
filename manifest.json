@@ -2,19 +2,19 @@
   "product": "teslabim",
   "channel": "stable",
   "plugin": {
-    "latest": "18.1.0014",
+    "latest": "18.1.0015",
     "releases": [
       {
-        "version": "18.1.0014",
-        "released": "2026-11-23T18:22:20.9536109+00:00",
+        "version": "18.1.0015",
+        "released": "2026-12-01T05:57:04.6547757+00:00",
         "mandatory": false,
         "minUpdaterVersion": "1.0.0.0",
         "notesUrl": "https://www.teslabim.ru/news",
         "package": {
           "url": "https://github.com/Teslabim/Teslabim/releases/latest/download/TeslabimPlugin.msi",
-          "size": 86295416,
-          "sha256": "396d1b6075553a3444c14b66665470e7bedc8776c0598769ceff166aa7b55bd7",
-          "signature": "PpafUZOayU7MuuXJDzP3GoHjpxz58q9h4bow2sY4wYc+Y5NPckOLZoIJ1XURnrFWYffJXk9Yk107FSNm97lDCA=="
+          "size": 86664056,
+          "sha256": "4e31337cccfe0c34fe0e7639c56e74a278a8daf90eec70f9a4704c276ea84cdf",
+          "signature": "NSKOw8voI4cSUsone51cimsvvGoWffsUOVyEd9ZI8jmam4uoFt6HpfWNi0Ki7B5VQK9zDs19BfuFXroAxp1rCg=="
         }
       }
     ]
@@ -24,13 +24,13 @@
     "releases": [
       {
         "version": "1.0.17",
-        "released": "2026-11-23T18:22:21.0451045+00:00",
+        "released": "2026-12-01T05:57:04.7477166+00:00",
         "mandatory": false,
         "package": {
           "url": "https://github.com/Teslabim/Teslabim/releases/latest/download/TeslabimUpdater.msi",
           "size": 70918144,
           "sha256": "7e3211f0e5c27eec9fab9e77677519265bebe98c3e4c5760ebaf956b032fe35e",
-          "signature": "vzfRfggpyFtpZRJRRHlUeaRh5tWxYWQGmPu7Ie9h7EZ57jCmAKbctPe7CmBBzUqCnlisqkX0C0JPbEfIuSJLyw=="
+          "signature": "1fdQephsOHhNMAjxowayy0YKY/sbQKHeFlui+oH/grCRFoZh/gz78sOs2/XAfkY6XggOW95y5mGetGblJJJUzQ=="
         }
       }
     ]
